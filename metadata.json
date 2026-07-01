@@ -1,0 +1,6 @@
+{
+  "name": "3D Model Explorer",
+  "description": "An interactive 3D model explorer and viewer powered by Three.js, React Three Fiber, and Drei. Supports loading pre-set and custom .glb/.gltf models, camera controls, lighting settings, dynamic annotations, and interactive material customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
